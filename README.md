@@ -3,7 +3,7 @@
 A modern cafe website template built with React, Vite, and Tailwind CSS. Ships a polished marketing site, a dynamic menu page backed by MongoDB, a contact flow for email inquiries, multilingual content, and an admin interface for editing menu sections and items.
 
 ## Live Preview
-https://template-cafe.netlify.app/
+https://boldbrew-cafe.netlify.app/
 
 ## Tech Stack
 - **Vite** · React · JavaScript
